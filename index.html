@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>加分題#2 - 設備偵測網頁</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="desktop-content" class="container">
+        <h1>🖥️ 這是桌電版頁面</h1>
+        <nav>
+            <button onclick="showSection('intro')">個人簡介</button>
+            <button onclick="showSection('skills')">興趣專長</button>
+        </nav>
+        <section id="intro" class="content-box">
+            <h2>個人簡介 (Desktop)</h2>
+            <p>這裡是大螢幕專屬的詳細介紹內容...</p>
+        </section>
+        <section id="skills" class="content-box" style="display:none;">
+            <h2>興趣專長 (Desktop)</h2>
+            <ul>
+                <li>網頁開發</li>
+                <li>數據分析</li>
+            </ul>
+        </section>
+    </div>
+
+    <div id="mobile-content" class="container">
+        <h1>📱 這是手機版頁面</h1>
+        <div class="tab-menu">
+            <span onclick="showSectionMobile('intro-m')">簡介</span> | 
+            <span onclick="showSectionMobile('skills-m')">專長</span>
+        </div>
+        <section id="intro-m" class="m-box">
+            <h2>簡介 (Mobile)</h2>
+            <p>手機版簡潔內容。</p>
+        </section>
+        <section id="skills-m" class="m-box" style="display:none;">
+            <h2>專長 (Mobile)</h2>
+            <p>精簡的專長清單。</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
